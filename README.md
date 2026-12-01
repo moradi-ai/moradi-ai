@@ -16,5 +16,5 @@ Here are some ideas to get you started:
 -->
 [![Boot.dev Introduction to Python Course certificate](https://api.boot.dev/v1/static/certificate/c82b30a9-2d00-4c01-9c9e-355074950275)](https://www.boot.dev/certificates/c82b30a9-2d00-4c01-9c9e-355074950275)
 
-[![Boot.dev Introduction to Python Course certificate](https://api.boot.dev/v1/static/certificate/c82b30a9-2d00-4c01-9c9e-355074950275)](https://www.boot.dev/certificates/c82b30a9-2d00-4c01-9c9e-355074950275)
+[![Boot.dev Learn Linux certificate](https://api.boot.dev/v1/static/certificate/792d7b8f-b818-424a-942b-a68477a6cb05)](https://www.boot.dev/certificates/792d7b8f-b818-424a-942b-a68477a6cb05)
 
