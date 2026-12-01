@@ -15,3 +15,6 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 [![Boot.dev Introduction to Python Course certificate](https://api.boot.dev/v1/static/certificate/c82b30a9-2d00-4c01-9c9e-355074950275)](https://www.boot.dev/certificates/c82b30a9-2d00-4c01-9c9e-355074950275)
+
+[![Boot.dev Introduction to Python Course certificate](https://api.boot.dev/v1/static/certificate/c82b30a9-2d00-4c01-9c9e-355074950275)](https://www.boot.dev/certificates/c82b30a9-2d00-4c01-9c9e-355074950275)
+
