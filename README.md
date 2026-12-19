@@ -18,3 +18,4 @@ Here are some ideas to get you started:
 
 [![Boot.dev Learn Linux certificate](https://api.boot.dev/v1/static/certificate/792d7b8f-b818-424a-942b-a68477a6cb05)](https://www.boot.dev/certificates/792d7b8f-b818-424a-942b-a68477a6cb05)
 
+[![Boot.dev Learn Git certificate](https://api.boot.dev/v1/static/certificate/01d17178-6a9f-4384-9d6e-2e5e048f78a4)](https://www.boot.dev/certificates/01d17178-6a9f-4384-9d6e-2e5e048f78a4)
